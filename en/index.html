@@ -1,15 +1,702 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' https://img.youtube.com https://intra.vkstudio.fr; frame-src https://www.youtube-nocookie.com; connect-src https://formspree.io; form-action https://formspree.io; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="0; url=https://babarstudio.fr/">
-  <link rel="canonical" href="https://babarstudio.fr/">
-  <meta name="robots" content="noindex">
-  <title>Redirection — BabarStudio</title>
+
+  <title>BabarStudio | Freelance video editor — podcasts, social media, corporate videos</title>
+  <meta name="description" content="Nicolas Barette, remote freelance video editor: podcasts, shorts for social media, adverts and corporate videos, delivered in 7 days. Free quote within 48 h.">
+  <link rel="canonical" href="https://babarstudio.fr/en/">
+  <link rel="alternate" hreflang="fr" href="https://babarstudio.fr/">
+  <link rel="alternate" hreflang="en" href="https://babarstudio.fr/en/">
+  <link rel="alternate" hreflang="x-default" href="https://babarstudio.fr/">
+  <meta name="theme-color" content="#0f0c0a">
+
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+
+  <!-- Preview when the link is shared (WhatsApp, LinkedIn, Instagram...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BabarStudio">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:url" content="https://babarstudio.fr/en/">
+  <meta property="og:title" content="BabarStudio | Freelance video editor — podcasts, social media, corporate videos">
+  <meta property="og:description" content="Nicolas Barette, remote freelance video editor: podcasts, shorts for social media, adverts and corporate videos, delivered in 7 days. Free quote within 48 h.">
+  <meta property="og:image" content="https://babarstudio.fr/og-image.jpg?v=5">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BabarStudio — Nicolas Barette, video editor">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BabarStudio | Freelance video editor — podcasts, social media, corporate videos">
+  <meta name="twitter:description" content="Nicolas Barette, remote freelance video editor: podcasts, shorts for social media, adverts and corporate videos, delivered in 7 days. Free quote within 48 h.">
+  <meta name="twitter:image" content="https://babarstudio.fr/og-image.jpg?v=5">
+  <meta name="twitter:image:alt" content="BabarStudio — Nicolas Barette, video editor">
+
+  <link rel="preload" href="../fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "@id": "https://babarstudio.fr/#business",
+      "name": "BabarStudio",
+      "alternateName": ["Babar Studio", "Babarstudio", "babarstudio.fr"],
+      "description": "Remote freelance video editing: podcasts (episodes, trailers, shorts, thumbnails), vertical videos for social media, adverts and corporate videos, delivered in 7 days.",
+      "serviceType": "Video editing",
+      "url": "https://babarstudio.fr/",
+      "logo": "https://babarstudio.fr/Logo.png",
+      "image": "https://babarstudio.fr/og-image.jpg?v=5",
+      "email": "nicolas.babarstudio@gmail.com",
+      "priceRange": "€€",
+      "founder": { "@type": "Person", "name": "Nicolas Barette", "jobTitle": "Video editor" },
+      "areaServed": ["France", "Belgium", "Switzerland", "Canada", "Luxembourg"],
+      "knowsLanguage": ["fr", "en"]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://babarstudio.fr/#website",
+      "name": "BabarStudio",
+      "alternateName": ["Babar Studio", "Babarstudio"],
+      "url": "https://babarstudio.fr/",
+      "inLanguage": ["fr", "en"],
+      "publisher": { "@id": "https://babarstudio.fr/#business" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do you use AI?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, as a tool, to save time on repetitive tasks. The editing choices, the pacing and the selection of clips are made by me." } },
+        { "@type": "Question", "name": "Can I try before committing?", "acceptedAnswer": { "@type": "Answer", "text": "Yes: a first podcast episode at the plan rate, €450 instead of €500, or a first vertical video at the single-video rate. Then we move to a plan if it suits you." } },
+        { "@type": "Question", "name": "How long is the commitment?", "acceptedAnswer": { "@type": "Answer", "text": "One month for plans, renewable. One-off services come with no commitment." } },
+        { "@type": "Question", "name": "Which footage formats do you accept?", "acceptedAnswer": { "@type": "Answer", "text": "All common formats, single camera or multicam, with or without separate audio, even shot on a smartphone." } },
+        { "@type": "Question", "name": "What are your turnaround times?", "acceptedAnswer": { "@type": "Answer", "text": "Quote within 48 h, delivery in 7 days after receiving the footage. A shorter turnaround may be possible depending on the schedule; ask when requesting your quote." } }
+      ]
+    }
+  ]
+  </script>
 </head>
 <body>
-  <p>Cette page n'existe plus, vous allez être redirigé vers <a href="https://babarstudio.fr/">https://babarstudio.fr/</a>. / This page has moved to <a href="https://babarstudio.fr/">https://babarstudio.fr/</a>.</p>
+
+  <!-- Line icons (1.5 stroke): defined once, referenced via <use> -->
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-9 5.7a1.9 1.9 0 0 1-2 0L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  </svg>
+
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#accueil" class="nav-logo" aria-label="BabarStudio, top of page">
+        <img src="../logo.svg" alt="BabarStudio" class="nav-logo-img" width="64" height="64">
+        <span class="nav-logo-text"><span class="logo-babar">Babar</span><span class="logo-studio">Studio</span></span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks" data-label-open="Open menu" data-label-close="Close menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#clients">Clients</a></li>
+        <li><a href="#offres">Offers</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#methode">Process</a></li>
+        <li><a href="#a-propos">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="lang-switch">
+        <a href="../" hreflang="fr">FR</a>
+        <span aria-hidden="true">/</span>
+        <a href="./" hreflang="en" class="active" aria-current="true">EN</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+  <!-- ===== 1. HERO ===== -->
+  <section id="accueil">
+    <div class="hero-content">
+      <h1 class="hero-title">You film.<br><span class="neon-text">I edit.</span></h1>
+      <p class="hero-subtitle">Podcasts, shorts for social media, adverts, corporate videos: from raw footage to a ready-to-publish file, delivered in 7&nbsp;days.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary">Let's talk about your project</a>
+        <a href="#offres" class="btn btn-outline">See the offers</a>
+      </div>
+      <p class="hero-note"><span>Editor for LeBunkerBTC and La&nbsp;Martingale</span><span>100% remote</span><span>Free quote within 48&nbsp;h</span></p>
+    </div>
+  </section>
+
+  <!-- ===== 2. PROOF ===== -->
+  <section id="clients">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">They trusted me with their <span class="neon-text">videos</span></h2>
+        <p class="section-subtitle">Podcasts, media, agencies and businesses, in France and across the French-speaking world.</p>
+      </div>
+      <ul class="clients-grid clients-grid--4 reveal" aria-label="Clients">
+        <li class="client-card"><p class="client-name">LeBunkerBTC</p><p class="client-type">Crypto &amp; Bitcoin podcast</p></li>
+        <li class="client-card"><p class="client-name">La Martingale</p><p class="client-type">Finance podcast</p></li>
+        <li class="client-card"><p class="client-name">Allô La Martingale</p><p class="client-type">Live finance show</p></li>
+        <li class="client-card"><p class="client-name">Dream of Farm</p><p class="client-type">Holiday rental</p></li>
+        <li class="client-card"><p class="client-name">FR6 Productions</p><p class="client-type">Video agency</p></li>
+        <li class="client-card"><p class="client-name">Aya Media</p><p class="client-type">Audiovisual production</p></li>
+        <li class="client-card"><p class="client-name">SG4F</p><p class="client-type">Stargate association</p></li>
+        <li class="client-card"><p class="client-name">McChloe</p><p class="client-type">Motorbike influencer</p></li>
+      </ul>
+      <div class="proofs reveal">
+        <article class="proof-card">
+          <h3 class="proof-name">LeBunkerBTC</h3>
+          <p class="proof-text"><strong>4 recordings a month</strong>, cut into <strong>8 episodes and 16 trailers</strong>. From <strong>5,900 to 20,500 subscribers</strong> and from <strong>455,000 to 2.7&nbsp;million views</strong> in one year.</p>
+        </article>
+        <article class="proof-card">
+          <h3 class="proof-name">La Martingale</h3>
+          <p class="proof-text"><strong>4 to 10 shorts a month</strong> taken from the episodes.</p>
+        </article>
+      </div>
+      <!-- Client video reviews, hosted on the site (no request to YouTube) -->
+      <div class="testimonials">
+        <figure class="testimonial reveal">
+          <div class="video-card vertical-card testimonial-card" data-video-src="../videos/temoignage-lamartingale.mp4" role="button" tabindex="0" aria-label="Play the client video review: Lhou, La Martingale">
+            <div class="video-thumb">
+              <img class="video-thumb-img" src="../videos/temoignage-lamartingale.jpg" alt="" width="540" height="960" loading="lazy" decoding="async">
+              <div class="thumb-overlay">
+                <span class="play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                </span>
+              </div>
+            </div>
+          </div>
+          <figcaption class="testimonial-body">
+            <span class="chip testimonial-chip">Client review</span>
+            <strong class="testimonial-name">Lhou</strong>
+            <p class="testimonial-type">Producer of the podcasts La Martingale and Vivement la reprise</p>
+            <p class="testimonial-note">Her video feedback on our collaboration (19&nbsp;s).</p>
+          </figcaption>
+        </figure>
+        <figure class="testimonial reveal">
+          <div class="video-card vertical-card testimonial-card" data-video-src="../videos/temoignage-lebunkerbtc.mp4" role="button" tabindex="0" aria-label="Play the client video review: Gégé, LeBunkerBTC">
+            <div class="video-thumb">
+              <img class="video-thumb-img" src="../videos/temoignage-lebunkerbtc.jpg" alt="" width="540" height="960" loading="lazy" decoding="async">
+              <div class="thumb-overlay">
+                <span class="play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                </span>
+              </div>
+            </div>
+          </div>
+          <figcaption class="testimonial-body">
+            <span class="chip testimonial-chip">Client review</span>
+            <strong class="testimonial-name">Gégé</strong>
+            <p class="testimonial-type">LeBunkerBTC YouTube channel — crypto &amp; Bitcoin</p>
+            <p class="testimonial-note">His video feedback on our collaboration (22&nbsp;s).</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. OFFERS ===== -->
+  <section id="offres">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">An offer for every <span class="neon-text">format</span></h2>
+        <p class="section-subtitle">Clear prices for podcasts and social media, a quote for everything else.</p>
+      </div>
+      <div class="tarifs-cards reveal">
+
+        <div class="tarif-big-card">
+          <div class="tarif-card-header">
+            <h3 class="tarif-card-title"><span class="neon-text">Podcast</span></h3>
+            <p class="tarif-card-intro">You record, I take care of the rest: the episode, its trailers and, depending on the plan, the shorts, thumbnails and copy.</p>
+          </div>
+          <div class="tarif-card-body">
+            <div class="tarif-line">
+              <div class="tarif-line-info"><span class="tarif-line-name">Single episode</span><span class="tarif-line-desc">The edited episode (multicam, cleaned-up audio, graphics) and its trailer in horizontal and vertical. Per published episode, up to 1&nbsp;h&nbsp;30&nbsp;min.</span></div>
+              <span class="tarif-line-price">€500</span>
+            </div>
+            <div class="tarif-line">
+              <div class="tarif-line-info"><span class="tarif-line-name">Essentials</span><span class="tarif-line-desc">4 episodes and their trailers, every month, without having to think about it.</span></div>
+              <span class="tarif-line-price">€1,800<span class="tarif-per">/month</span></span>
+            </div>
+            <div class="tarif-line">
+              <div class="tarif-line-info"><span class="tarif-line-name">Complete</span><span class="tarif-line-desc">Essentials + 12 ready-to-post shorts + thumbnails + titles, descriptions and chapters.</span></div>
+              <span class="tarif-line-price">€2,400<span class="tarif-per">/month</span></span>
+            </div>
+            <div class="tarif-line">
+              <div class="tarif-line-info"><span class="tarif-line-name">Studios and radio stations</span><span class="tarif-line-desc">White-label editing for recording studios, show clips for radio stations.</span></div>
+              <a href="#contact" class="tarif-line-price tarif-devis">On request</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tarif-big-card">
+          <div class="tarif-card-header">
+            <h3 class="tarif-card-title">Social <span class="neon-text">media</span></h3>
+            <p class="tarif-card-intro">Your footage, even shot on a smartphone, turned into vertical videos ready for TikTok, Instagram and YouTube Shorts.</p>
+          </div>
+          <div class="tarif-card-body">
+            <div class="tarif-line">
+              <div class="tarif-line-info"><span class="tarif-line-name">Vertical video · 1&nbsp;min</span><span class="tarif-line-desc">Cuts, b-roll, custom subtitles, music.</span></div>
+              <span class="tarif-line-price">€125</span>
+            </div>
+            <div class="tarif-line">
+              <div class="tarif-line-info"><span class="tarif-line-name">10-video pack</span><span class="tarif-line-desc">A month of content, delivered in two batches.</span></div>
+              <span class="tarif-line-price">€1,000</span>
+            </div>
+            <div class="tarif-line">
+              <div class="tarif-line-info"><span class="tarif-line-name">Motion design · 1&nbsp;min</span><span class="tarif-line-desc">Bespoke animations, animated titles, visual effects.</span></div>
+              <span class="tarif-line-price">from €500</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tarif-big-card">
+          <div class="tarif-card-header">
+            <h3 class="tarif-card-title">YouTube, advertising, <span class="neon-text">corporate</span></h3>
+            <p class="tarif-card-intro">Every project is different: I quote after a 15&nbsp;min call, with no obligation.</p>
+          </div>
+          <div class="tarif-card-body">
+            <div class="tarif-line">
+              <div class="tarif-line-info"><span class="tarif-line-name">YouTube video</span><span class="tarif-line-desc">Interview, vlog, long-form: editing, graphics, thumbnail.</span></div>
+              <a href="#contact" class="tarif-line-price tarif-devis">On request</a>
+            </div>
+            <div class="tarif-line">
+              <div class="tarif-line-info"><span class="tarif-line-name">Advert and corporate film</span><span class="tarif-line-desc">From 30 seconds to 5 minutes, for your social channels or your website.</span></div>
+              <a href="#contact" class="tarif-line-price tarif-devis">On request</a>
+            </div>
+            <div class="tarif-line">
+              <div class="tarif-line-info"><span class="tarif-line-name">Property, events, other formats</span><span class="tarif-line-desc">Property tour, aftermovie, presentation.</span></div>
+              <a href="#contact" class="tarif-line-price tarif-devis">On request</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <p class="tarif-note reveal">Included in every offer: 2 rounds of revisions, delivery in 7&nbsp;days, ready-to-publish files. Plans: one-month commitment, renewable.</p>
+      <p class="offers-cta reveal"><a href="#contact" class="btn btn-primary">Request a quote</a></p>
+    </div>
+  </section>
+
+  <!-- ===== 4. PORTFOLIO ===== -->
+  <!-- All videos play in the YouTube player (youtube-nocookie iframe);
+       only the thumbnail is loaded from img.youtube.com. No client video is
+       hosted on the site. Keep the "vertical-card" class for a 9:16 format. -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">What I deliver, <span class="neon-text">in practice</span></h2>
+        <p class="section-subtitle">A few projects, from podcasts to property videos.</p>
+      </div>
+      <div class="pf-cats">
+
+        <div class="pf-cat reveal" id="pf-podcast">
+          <div class="pf-cat-head">
+            <span class="pf-cat-num" aria-hidden="true">01</span>
+            <h3 class="pf-cat-title">Podcast</h3>
+            <p class="pf-cat-lead">Full episodes, trailers and vertical clips for social media.</p>
+          </div>
+          <div class="pf-row">
+
+            <div class="video-card" data-video-id="S9YwZk9GxUA" role="button" tabindex="0" aria-label="Play video: Full LeBunkerBTC episode (Episode, Multicam)">
+              <div class="video-thumb">
+                <img class="video-thumb-img" src="https://img.youtube.com/vi/S9YwZk9GxUA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <div class="thumb-overlay">
+                  <span class="play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="video-info">
+                <p class="video-tags"><span class="chip">Episode</span><span class="chip">Multicam</span></p>
+                <h4>Full LeBunkerBTC episode</h4>
+                <p>A 2.5-hour recording cut into 2 episodes, with multicam and graphics.</p>
+              </div>
+            </div>
+
+            <div class="video-card" data-video-id="qSYP_4bzUGI" role="button" tabindex="0" aria-label="Play video: LeBunkerBTC launch trailer (Trailer, Launch)">
+              <div class="video-thumb">
+                <img class="video-thumb-img" src="https://img.youtube.com/vi/qSYP_4bzUGI/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <div class="thumb-overlay">
+                  <span class="play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="video-info">
+                <p class="video-tags"><span class="chip">Trailer</span><span class="chip">Launch</span></p>
+                <h4>LeBunkerBTC launch trailer</h4>
+                <p>The launch trailer for the channel.</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="pf-row">
+
+            <div class="video-card vertical-card" data-video-id="v4FMoiIoyGo" role="button" tabindex="0" aria-label="Play video: LeBunkerBTC trailer (Trailer, Vertical)">
+              <div class="video-thumb">
+                <img class="video-thumb-img" src="https://img.youtube.com/vi/v4FMoiIoyGo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <div class="thumb-overlay">
+                  <span class="play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="video-info">
+                <p class="video-tags"><span class="chip">Trailer</span><span class="chip">Vertical</span></p>
+                <h4>LeBunkerBTC trailer</h4>
+                <p>The trailer that makes you want to hit play on the episode, in vertical for social media.</p>
+              </div>
+            </div>
+
+            <div class="video-card vertical-card" data-video-id="95V0pEUtV80" role="button" tabindex="0" aria-label="Play video: La Martingale short (Short, Subtitled)">
+              <div class="video-thumb">
+                <img class="video-thumb-img" src="https://img.youtube.com/vi/95V0pEUtV80/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <div class="thumb-overlay">
+                  <span class="play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="video-info">
+                <p class="video-tags"><span class="chip">Short</span><span class="chip">Subtitled</span></p>
+                <h4>La Martingale short</h4>
+                <p>A clip chosen to hook viewers in 3 seconds, subtitled.</p>
+              </div>
+            </div>
+
+            <div class="video-card vertical-card" data-video-id="3FsBFDKY69Y" role="button" tabindex="0" aria-label="Play video: Allô La Martingale short (Short, Live)">
+              <div class="video-thumb">
+                <img class="video-thumb-img" src="https://img.youtube.com/vi/3FsBFDKY69Y/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <div class="thumb-overlay">
+                  <span class="play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="video-info">
+                <p class="video-tags"><span class="chip">Short</span><span class="chip">Live</span></p>
+                <h4>Allô La Martingale short</h4>
+                <p>Same approach, on a different show format.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="pf-cat reveal" id="pf-immobilier">
+          <div class="pf-cat-head">
+            <span class="pf-cat-num" aria-hidden="true">02</span>
+            <h3 class="pf-cat-title">Property</h3>
+            <p class="pf-cat-lead">Interviews and presentation videos to showcase a property or a holiday rental.</p>
+          </div>
+          <div class="pf-row">
+
+            <div class="video-card" data-video-id="2Q8TiTRGKOY" role="button" tabindex="0" aria-label="Play video: Dream of Farm (Interview, Holiday rental)">
+              <div class="video-thumb">
+                <img class="video-thumb-img" src="https://img.youtube.com/vi/2Q8TiTRGKOY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <div class="thumb-overlay">
+                  <span class="play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="video-info">
+                <p class="video-tags"><span class="chip">Interview</span><span class="chip">Holiday rental</span></p>
+                <h4>Dream of Farm</h4>
+                <p>An interview with the owners and footage of the place, edited to make you want to book.</p>
+              </div>
+            </div>
+
+            <div class="video-card vertical-card" data-video-id="GKtKZHxiiGo" role="button" tabindex="0" aria-label="Play video: Maison Edit (Presentation, Short)">
+              <div class="video-thumb">
+                <img class="video-thumb-img" src="https://img.youtube.com/vi/GKtKZHxiiGo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <div class="thumb-overlay">
+                  <span class="play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="video-info">
+                <p class="video-tags"><span class="chip">Presentation</span><span class="chip">Short</span></p>
+                <h4>Maison Edit</h4>
+                <p>A house tour in vertical format, paced for social media.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="pf-cat reveal" id="pf-pub">
+          <div class="pf-cat-head">
+            <span class="pf-cat-num" aria-hidden="true">03</span>
+            <h3 class="pf-cat-title">Advertising</h3>
+            <p class="pf-cat-lead">Spots designed to grab attention from the very first seconds.</p>
+          </div>
+          <div class="pf-row">
+
+            <div class="video-card" data-video-id="T-bBaKqZy_k" role="button" tabindex="0" aria-label="Play video: Boutique de Costumes (Advert, Fashion)">
+              <div class="video-thumb">
+                <img class="video-thumb-img" src="https://img.youtube.com/vi/T-bBaKqZy_k/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <div class="thumb-overlay">
+                  <span class="play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="video-info">
+                <p class="video-tags"><span class="chip">Advert</span><span class="chip">Fashion</span></p>
+                <h4>Boutique de Costumes</h4>
+                <p>An advert for a bespoke suit shop.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="pf-cat reveal" id="pf-creations">
+          <div class="pf-cat-head">
+            <span class="pf-cat-num" aria-hidden="true">04</span>
+            <h3 class="pf-cat-title">Creations</h3>
+            <p class="pf-cat-lead">Personal projects, for the love of editing.</p>
+          </div>
+          <div class="pf-row">
+
+            <div class="video-card" data-video-id="X0KjoYI2nD8" role="button" tabindex="0" aria-label="Play video: Harley-Davidson Dyna Fat Bob 2017 (Motorbike film, Creation)">
+              <div class="video-thumb">
+                <img class="video-thumb-img" src="https://img.youtube.com/vi/X0KjoYI2nD8/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <div class="thumb-overlay">
+                  <span class="play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="video-info">
+                <p class="video-tags"><span class="chip">Motorbike film</span><span class="chip">Creation</span></p>
+                <h4>Harley-Davidson Dyna Fat Bob 2017</h4>
+                <p>A cinematic film around a motorbike, from staging to editing.</p>
+              </div>
+            </div>
+
+            <div class="video-card" data-video-id="kVLXleCpIW0" role="button" tabindex="0" aria-label="Play video: Bulgaria Edit (Vlog, Travel)">
+              <div class="video-thumb">
+                <img class="video-thumb-img" src="https://img.youtube.com/vi/kVLXleCpIW0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+                <div class="thumb-overlay">
+                  <span class="play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="video-info">
+                <p class="video-tags"><span class="chip">Vlog</span><span class="chip">Travel</span></p>
+                <h4>Bulgaria Edit</h4>
+                <p>A cinematic edit of a holiday in Bulgaria, landscapes and highlights.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5. PROCESS ===== -->
+  <section id="methode">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">How it <span class="neon-text">works</span></h2>
+      </div>
+      <ol class="method-steps reveal">
+        <li><span><strong>We talk (15&nbsp;min)</strong>: your project, your style, your formats. I send you a quote within 48&nbsp;h.</span></li>
+        <li><span><strong>You send me your footage</strong>: via a link (Google Drive, WeTransfer, Dropbox), even shot on a smartphone.</span></li>
+        <li><span><strong>I deliver in 7&nbsp;days</strong>: the edited video and, depending on the plan, trailers, shorts, thumbnails and copy.</span></li>
+        <li><span><strong>You approve</strong>: 2 rounds of revisions included.</span></li>
+        <li><span><strong>You publish</strong>: the files are ready for YouTube, Spotify, your website and social media.</span></li>
+      </ol>
+      <p class="method-note reveal">A first trial podcast episode is available at the plan rate (€450 instead of €500), before you commit.</p>
+    </div>
+  </section>
+
+  <!-- ===== 6. ABOUT ===== -->
+  <section id="a-propos">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Nicolas, aka <span class="neon-text">Babar</span></h2>
+      </div>
+      <div class="about-grid reveal">
+        <div class="about-photo">
+          <picture>
+            <source type="image/webp" srcset="../nicolas-barette-400.webp 400w, ../nicolas-barette-800.webp 800w" sizes="(max-width: 700px) 220px, (max-width: 960px) 260px, 280px">
+            <img src="../nicolas-barette.jpg" alt="Portrait of Nicolas Barette, video editor" class="about-img" width="800" height="1067" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="about-text">
+          <p>I spent 7 years in the French Air and Space Force as a radar technician. One thing stayed with me: work delivered on time, done properly, without anyone having to chase me.</p>
+          <p>Today I bring that rigour to your videos: podcasts, social media content, adverts, corporate videos. I work on DaVinci Resolve Studio, 100% remotely, across the French-speaking world, in French and in English.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 7. CONTACT AND FAQ ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Let's talk about your <span class="neon-text">project</span></h2>
+        <p class="section-subtitle">Reply and free quote within 48&nbsp;h.</p>
+      </div>
+      <div class="contact-grid reveal">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg></div>
+            <div><h3>Email</h3><p><a href="mailto:nicolas.babarstudio@gmail.com">nicolas.babarstudio@gmail.com</a></p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg></div>
+            <div><h3>Location</h3><p>100% remote, in French and in English</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon" aria-hidden="true"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg></div>
+            <div><h3>Turnaround</h3><p>Quote within 48&nbsp;h, delivery in 7&nbsp;days</p></div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/xpqnleaw" method="POST" data-sending="Sending…">
+          <input type="hidden" name="_subject" value="Editing quote request — babarstudio.fr">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="profil">Your project</label>
+            <div class="select-wrap">
+              <select id="profil" name="profil" required>
+                <option value="" selected disabled>Choose an option</option>
+                <option value="Podcast">Podcast</option>
+                <option value="Social media videos">Social media videos</option>
+                <option value="YouTube">YouTube</option>
+                <option value="Advert or corporate video">Advert or corporate video</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="lien">Link to your channel, podcast or website <span class="form-optional">(optional)</span></label>
+            <input type="text" id="lien" name="lien" inputmode="url" autocomplete="url" placeholder="YouTube, Spotify, website…">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your project, your formats, your publishing schedule…" required></textarea>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="_gotcha">Do not fill in</label>
+            <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
+          <p class="form-privacy">Your details are used to reply to your request and prepare a quote. If you become a client, I may let you know about similar services; you can object at any time with a simple email. They are transmitted via Formspree (United States). <a href="privacy.html">Find out more</a></p>
+          <button type="submit" class="btn btn-primary">Send my request</button>
+          <p id="formStatus" class="form-status" role="status"></p>
+          <template id="formOk"><span class="form-ok">Thank you, your request has been received!</span> I will reply within 48&nbsp;h to the address you gave (remember to check your spam folder).</template>
+          <template id="formErr"><span class="form-err">Sending failed.</span> Your message is still in the form: try again, or email me directly at <a href="mailto:nicolas.babarstudio@gmail.com">nicolas.babarstudio@gmail.com</a>.</template>
+        </form>
+      </div>
+
+      <!-- FAQ: native accordion (<details>), no JavaScript -->
+      <div class="faq reveal">
+        <h3 class="faq-title">Frequently asked questions</h3>
+        <details class="faq-item">
+          <summary>Do you use AI?</summary>
+          <p>Yes, as a tool, to save time on repetitive tasks. The editing choices, the pacing and the selection of clips are made by me.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I try before committing?</summary>
+          <p>Yes: a first podcast episode at the plan rate, €450 instead of €500, or a first vertical video at the single-video rate. Then we move to a plan if it suits you.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How long is the commitment?</summary>
+          <p>One month for plans, renewable. One-off services come with no commitment.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Which footage formats do you accept?</summary>
+          <p>All common formats, single camera or multicam, with or without separate audio, even shot on a smartphone.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What are your turnaround times?</summary>
+          <p>Quote within 48&nbsp;h, delivery in 7&nbsp;days after receiving the footage. A shorter turnaround may be possible depending on the schedule; ask when requesting your quote.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ===== FLOATING CONTACT BUTTON ===== -->
+  <a href="#contact" class="sticky-cta">
+    <svg class="sticky-cta-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3.5 7 8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    <span>Request a quote<span class="sticky-cta-extra"> · within 48 h</span></span>
+  </a>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#accueil" class="footer-logo" aria-label="BabarStudio, top of page">
+          <img src="../logo.svg" alt="" width="64" height="64">
+          <span class="nav-logo-text"><span class="logo-babar">Babar</span><span class="logo-studio">Studio</span></span>
+        </a>
+        <p class="footer-tagline">Freelance video editor: podcasts, social media, adverts and corporate videos, 100% remote, in French and in English.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Site map">
+        <a href="#clients">Clients</a>
+        <a href="#offres">Offers</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#methode">Process</a>
+        <a href="#a-propos">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-contact">
+        <a href="mailto:nicolas.babarstudio@gmail.com">nicolas.babarstudio@gmail.com</a>
+        <span>100% remote, anywhere</span>
+        <a href="../" hreflang="fr" class="footer-lang">Version française</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Nicolas Barette — EI BabarStudio — All rights reserved</p>
+      <nav class="footer-links" aria-label="Legal information">
+        <a href="legal-notice.html">Legal notice</a>
+        <a href="terms.html">Terms of sale</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- ===== VIDEO MODAL ===== -->
+  <div id="videoModal" class="modal" role="dialog" aria-modal="true" aria-label="Video player" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close the video"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
+      <div class="modal-iframe-wrapper">
+        <iframe id="modalIframe" src="" allow="autoplay; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="YouTube video player"></iframe>
+        <!-- Native player for videos hosted on the site (client reviews) -->
+        <video id="modalVideo" controls playsinline preload="none" hidden></video>
+      </div>
+    </div>
+  </div>
+
+  <!-- Audience measurement: invisible image loaded from the VK Studio server, which counts
+       visits on behalf of BabarStudio (see the privacy policy, section 6) -->
+  <img src="https://intra.vkstudio.fr/api/portfolio/track?t=f965989f3eee4421881e27929b60ce0c" alt="" width="1" height="1" class="track-pixel" aria-hidden="true">
+
+  <script src="../script.js" defer></script>
 </body>
 </html>
