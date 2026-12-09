@@ -34,6 +34,16 @@ if (navToggle && navLinks) {
   });
 }
 
+// Pages légales : « Retour au site » ramène à la page d'où l'on vient (page montage
+// ou page UGC, qui ne doivent pas se renvoyer l'une à l'autre) ; sans historique,
+// le lien ordinaire vers l'accueil s'applique
+document.querySelectorAll('a.js-back').forEach(a => a.addEventListener('click', e => {
+  if (history.length > 1 && document.referrer && new URL(document.referrer).origin === location.origin) {
+    e.preventDefault();
+    history.back();
+  }
+}));
+
 // Apparition au scroll : dès qu'un bout de l'élément entre à l'écran (un seuil en %
 // laisserait invisibles les blocs très hauts, par exemple avec un fort zoom)
 const revealObserver = new IntersectionObserver((entries, observer) => {
